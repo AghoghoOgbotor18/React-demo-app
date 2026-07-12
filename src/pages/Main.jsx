@@ -45,7 +45,7 @@ export default function Main() {
                 <div>
                     <h1 className="text-xl text-ink">Members</h1>
                     <p className="mt-1 text-sm text-muted">
-                    {loading ? "—" : `${filteredUsers.length} of ${users.length}`}
+                    {loading ? "-" : `${filteredUsers.length} of ${users.length}`}
                     </p>
                 </div>
                 <div className="w-64">
