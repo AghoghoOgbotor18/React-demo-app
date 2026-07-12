@@ -13,7 +13,7 @@ export async function getUsers() {
 export async function getUserById(id) {
   const res = await fetch(`${BASE_URL}/users/${id}`);
   if (!res.ok) {
-    throw new Error("Could not load this record. Please try again.");
+    throw new Error("Could not load this member record. Please try again.");
   }
   return res.json();
 }
