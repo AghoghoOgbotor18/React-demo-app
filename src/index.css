@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Source Serif 4", ui-serif, serif;
+
+  --color-paper: #f6f5f1;
+  --color-ink: #1c1e1b;
+  --color-muted: #75786e;
+  --color-line: #dad6cc;
+  --color-accent: #35513f;
+  --color-accent-soft: #e7ece4;
+  --color-danger: #9c3b34;
+  --color-danger-soft: #f5e9e7;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+}
