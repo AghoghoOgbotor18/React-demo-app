@@ -3,7 +3,7 @@ import { Link, useParams } from "react-router-dom";
 import Header from "../components/Header";
 import LoadingState from "../components/LoadingState";
 import ErrorState from "../components/ErrorState";
-import { getUserById } from "../services/api";
+import { getUserById } from "../Services/Api";
 import { FaArrowLeft } from "react-icons/fa";
 
 const FIELDS = [
