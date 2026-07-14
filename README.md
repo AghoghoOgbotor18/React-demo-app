@@ -1,7 +1,5 @@
 # Directory — React Demo App
 
-# Directory: React Demo App
-
 A small React app with phone-number login, a searchable member list, and a
 detail view, built against the [JSONPlaceholder](https://jsonplaceholder.typicode.com)
 `/users` API.
