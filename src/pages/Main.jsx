@@ -4,7 +4,7 @@ import SearchBar from "../components/SearchBar";
 import UserListing from "../components/UserListing";
 import LoadingState from "../components/LoadingState";
 import ErrorState from "../components/ErrorState";
-import { getUsers } from "../services/api";
+import { getUsers } from "../Services/Api";
 
 export default function Main() {
     const [users, setUsers] = useState([]);
